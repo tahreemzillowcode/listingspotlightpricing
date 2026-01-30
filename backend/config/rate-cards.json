@@ -1,0 +1,16 @@
+{
+  "standalone": {
+    "name": "Standalone Spotlight",
+    "description": "Full-price Spotlight placements",
+    "baseRate": 500,
+    "currency": "USD",
+    "billingUnit": "placement/month"
+  },
+  "addon": {
+    "name": "Add-on Spotlight",
+    "description": "Discounted rate for add-on Spotlight purchases",
+    "baseRate": 350,
+    "currency": "USD",
+    "billingUnit": "placement/month"
+  }
+}
